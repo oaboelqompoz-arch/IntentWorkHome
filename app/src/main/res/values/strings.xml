@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">StudentApp</string>
+
+    <string-array name="departments">
+        <item>Computer Science</item>
+        <item>Engineering</item>
+        <item>Business</item>
+        <item>Medicine</item>
+        <item>Law</item>
+    </string-array>
+</resources>
